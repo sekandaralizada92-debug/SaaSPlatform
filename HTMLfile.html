@@ -1,11 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <title>TradeX</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+<div class="layout">
+
+  <aside class="sidebar">
+    <h2>TradeX</h2>
+    <nav>
+      <a class="active">Dashboard</a>
+      <a>Add Trade</a>
+      <a>Analytics</a>
+    </nav>
+  </aside>
+
+  <main class="content">
+
+    <header class="topbar">
+      <h1>Dashboard</h1>
+      <button class="primary-btn">+ New Trade</button>
+    </header>
+
+    <section class="cards">
+      <div class="card profit">+$1,240</div>
+      <div class="card">Win Rate 68%</div>
+      <div class="card">Trades 52</div>
+    </section>
+
+    <section class="grid">
+
+      <div class="panel">
+        <h3>Add Trade</h3>
+        <input placeholder="Entry Price">
+        <input placeholder="Exit Price">
+        <input placeholder="Stop Loss">
+        <button class="primary-btn">Save</button>
+      </div>
+
+      <div class="panel">
+        <h3>Recent Trades</h3>
+        <div class="trade profit">BTC +$120</div>
+        <div class="trade loss">ETH -$50</div>
+      </div>
+
+    </section>
+
+  </main>
+
+</div>
+
 </body>
 </html>
